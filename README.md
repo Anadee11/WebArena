@@ -191,7 +191,8 @@ graph TD
     B -->|Genera| F[Boleto / Pago]
     E -->|Transmite| G[Streaming en Vivo]
     E -->|Dispara Alerta| H[Dispositivo Wearable]
-    
+
+
 
 ## Functional Requirements
 
@@ -206,3 +207,8 @@ graph TD
 - **RF-08** El sistema deberá permitir a los usuarios explorar galerías históricas y leer las biografías de los artistas[cite: 1].
 - **RF-09** El sistema deberá bifurcar la navegación inicial basándose en el rol autenticado (Usuario o Administrador)[cite: 1].
 - **RF-10** El sistema deberá proveer al Administrador un dashboard con estadísticas de contenido y resumen de ventas[cite: 1].
+
+## Team Members
+*NOE CHAVERO MARTINEZ**
+**JUAN GUSTAVO ANGEL CRUZ MENDEZ**
+**OMAR SALINAS SALINAS **
