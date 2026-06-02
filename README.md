@@ -98,6 +98,31 @@ Miga-Co nace de una necesidad real en LATAM: las pastelerías artesanales carece
 | **RF-09** | El sistema deberá aplicar la identidad visual de cada pastelería (colores, logo, tipografía) mediante Context API + CSS variables. |
 | **RF-10** | El sistema deberá generar reportes de ventas por período (día, semana, mes) para que cada tenant pueda analizar su negocio. |
 
+# 📸 Evidencias de la Práctica
+
+## Evidencia 1: Fork del repositorio creado
+<img width="1919" height="970" alt="image" src="https://github.com/user-attachments/assets/e729c3b5-d624-4f5a-81b7-76618ee57466" />
+
+
+## Evidencia 2: Configuración de remotos - `git remote -v`
+<img width="1913" height="1010" alt="Captura de pantalla 2026-06-01 185007" src="https://github.com/user-attachments/assets/64729663-eb56-474e-ad52-bb19fad2251e" />
+
+
+## Evidencia 3: Ramas del proyecto - `git branch`
+<img width="1247" height="320" alt="image" src="https://github.com/user-attachments/assets/7e68e398-83af-4849-b132-989e54346abd" />
+
+
+## Evidencia 4: Historial de commits - `git log --oneline`
+<img width="1256" height="584" alt="image" src="https://github.com/user-attachments/assets/ae9a57c2-fb99-4680-bf55-3710a174a767" />
+
+
+## Evidencia 5: Pull Request creado
+<img width="1919" height="970" alt="Captura de pantalla 2026-06-01 192558" src="https://github.com/user-attachments/assets/ef3967a5-4f1f-4a59-8045-9b75b90e03cc" />
+
+## Evidencia 6: URL del Pull Request
+https://github.com/LiizethRR/WebArena/pull/2
+
+
 ## Architecture Diagram (Actividad D)
 
 ```mermaid
