@@ -122,6 +122,10 @@ Miga-Co nace de una necesidad real en LATAM: las pastelerías artesanales carece
 ## Evidencia 6: URL del Pull Request
 https://github.com/LiizethRR/WebArena/pull/2
 
+## Reto: 
+<img width="1918" height="981" alt="image" src="https://github.com/user-attachments/assets/b20ac046-bfa4-40aa-91ca-b7f37a23c16c" />
+
+
 
 ## Architecture Diagram (Actividad D)
 
