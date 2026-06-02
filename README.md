@@ -134,3 +134,71 @@ You have made it till the end. Kudos to you!!
 </tbody></table>
 <hr>
 
+
+
+# Student Contribution
+
+## Developer Information
+
+- Name: Omar Salinas
+- University: UNIVERSIDAD TECNOLOGICA DEL NORTE DE GUANAJUATO
+- Date: 01/06/2026
+
+## Proposed Improvements
+
+1.
+2.
+3.
+
+## Observations
+
+Lorem ipsum...
+
+## Project Strengths
+
+1. **Amigable para principiantes:** Es un proyecto excelente para personas que inician en Open Source.
+2. **Colaborativo:** Permite agrupar múltiples proyectos web en un solo lugar.
+3. **Instrucciones claras:** Cuenta con una guía detallada de contribución (`CONTRIBUTING.md`).
+4. **Organizado:** Fomenta un buen flujo de trabajo al requerir la asignación de *issues* antes de un Pull Request.
+5. **Fácil configuración:** El proceso de *fork* y clonación es muy sencillo de seguir localmente.
+
+## Improvement Opportunities
+
+1. **Agregar pruebas automatizadas:** Implementar GitHub Actions para validar el código de las contribuciones.
+2. **Plantillas de Issues:** Crear *templates* específicos para reportar bugs o proponer mejoras.
+3. **Soporte Multilingüe:** Traducir el `README.md` a español u otros idiomas para atraer más desarrolladores.
+4. **Demo en vivo:** Alojar la página principal (por ejemplo en Vercel o GitHub Pages) para ver los proyectos.
+5. **Estandarización de código:** Requerir el uso de herramientas como Prettier para mantener el código uniforme.
+
+## Technologies Used
+
+| Tecnología | Propósito |
+|------------|---------|
+| HTML5      | Estructura de los proyectos web |
+| CSS3       | Estilos y diseño visual |
+| JavaScript | Interactividad de los proyectos |
+| Git        | Control de versiones |
+| GitHub     | Alojamiento y colaboración de código |
+
+## Architecture Diagram
+
+```mermaid
+graph LR
+A[Desarrollador] -->|Hace Fork| B[Repositorio Personal]
+B -->|Clona| C[Entorno Local]
+C -->|Push a Rama Dev| B
+B -->|Pull Request| D[WebArena Principal]
+```
+
+## Functional Requirements
+
+- **RF-01** El repositorio deberá permitir visualizar la lista de proyectos web contribuidos.
+- **RF-02** El sistema deberá requerir que los usuarios tengan un *issue* asignado antes de contribuir.
+- **RF-03** El sistema deberá permitir a los desarrolladores agregar nuevas carpetas de proyectos.
+- **RF-04** El sistema deberá requerir que cada carpeta nueva contenga su propio archivo `README.md`.
+- **RF-05** El sistema deberá aislar el proyecto de cada usuario en su propio directorio.
+- **RF-06** El repositorio deberá proveer una guía de contribución accesible para todos.
+- **RF-07** El sistema no deberá permitir commits directos a la rama principal (main).
+- **RF-08** El sistema deberá soportar proyectos desarrollados con tecnologías web estándar (HTML/CSS/JS).
+- **RF-09** El sistema deberá mostrar badges actualizados del estado del proyecto.
+- **RF-10** El sistema deberá mantener una lista actualizada de los mantenedores del repositorio.
